@@ -237,5 +237,4 @@ initDb()
   })
   .catch((err) => {
     console.error("[db] failed to initialize schema:", err);
-    process.exit(1);
-  });
+    process.exit(1); });
