@@ -1,0 +1,19 @@
+{
+  "name": "spf-complaint-register-sync",
+  "version": "1.0.0",
+  "description": "Instant Jotform webhook sync + Admin dashboard for the Al Osool SPF Complaint Register",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.13.1",
+    "multer": "^1.4.5-lts.1",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.5"
+  }
+}
